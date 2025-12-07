@@ -1,7 +1,5 @@
 # Methane Guard - Frontend Dashboard
 
-[**Live Demo**](https://methane-guard.netlify.app/)
-
 ## Overview
 The **Methane Guard** dashboard is a specialized real-time monitoring tool designed for satellite operations. It visualizes methane leak data detected via satellite imagery over the Azerbaijani region, specifically focusing on key infrastructure zones.
 
