@@ -1,0 +1,87 @@
+# --- Global ---
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.log
+tmp/
+
+# --- Backend ---
+Backend/HELP.md
+Backend/.gradle/
+Backend/build/
+!Backend/gradle/wrapper/gradle-wrapper.jar
+!Backend/src/main/**/build/
+!Backend/src/test/**/build/
+Backend/bin/
+!Backend/src/main/**/bin/
+!Backend/src/test/**/bin/
+# STS
+Backend/.apt_generated
+Backend/.classpath
+Backend/.factorypath
+Backend/.project
+Backend/.settings
+Backend/.springBeans
+Backend/.sts4-cache
+# IntelliJ (Scoped)
+Backend/*.iws
+Backend/*.iml
+Backend/*.ipr
+Backend/out/
+!Backend/src/main/**/out/
+!Backend/src/test/**/out/
+# NetBeans
+Backend/nbproject/private/
+Backend/nbbuild/
+Backend/dist/
+Backend/nbdist/
+Backend/.nb-gradle/
+
+# --- ML ---
+# Python
+ML/__pycache__/
+ML/*.py[cod]
+ML/*.so
+ML/.Python
+ML/env/
+ML/build/
+ML/develop-eggs/
+ML/dist/
+ML/downloads/
+ML/eggs/
+ML/.eggs/
+ML/lib/
+ML/lib64/
+ML/parts/
+ML/sdist/
+ML/var/
+ML/*.egg-info/
+ML/.installed.cfg
+ML/*.egg
+ML/*.manifest
+ML/*.spec
+ML/pip-log.txt
+ML/htmlcov/
+ML/.tox/
+ML/.coverage
+ML/.coverage.*
+ML/.cache
+ML/nosetests.xml
+ML/coverage.xml
+ML/*.cover
+ML/*.mo
+ML/*.pot
+ML/docs/_build/
+ML/target/
+ML/.env
+ML/*.db
+ML/*.rdb
+ML/.spyproject/
+ML/.ipynb_checkpoints/
+# Custom ML Artifacts
+ML/outputs
+ML/data/*
+ML/notebooks/data
+ML/src/lightning_logs
+ML/src/wandb
